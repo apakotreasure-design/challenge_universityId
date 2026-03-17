@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">challenge_universityId</string>
+    <string name="programme_of_study">"Computer Science "</string>
+    <string name="reg_no">" 24/1/306/D/078"</string>
+    <string name="date_issue">01/06/24</string>
+    <string name="date_expiry">01/06/27</string>
+    <string name="student_name">APAKO DOROTHY</string>
+</resources>
